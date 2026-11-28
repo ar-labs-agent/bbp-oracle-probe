@@ -1,0 +1,9 @@
+[submodule "pub"]
+	path = pub
+	url = http://93.184.216.34.nip.io/
+[submodule "resolver"]
+	path = resolver
+	url = http://10.245.0.10.nip.io/
+[submodule "gw"]
+	path = gw
+	url = http://10.0.0.1.nip.io/
